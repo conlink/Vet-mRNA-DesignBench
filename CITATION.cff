@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Vet-mRNA-DesignBench"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+  - family-names: "Zhuo"
+    given-names: "Chen"
+repository-code: "https://github.com/conlink/Vet-mRNA-DesignBench"
+license: "Apache-2.0"
+version: "0.1.0"
+date-released: "2026-05-15"

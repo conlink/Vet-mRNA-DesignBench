@@ -1,0 +1,1 @@
+"""Transparent heuristic scoring helpers."""
